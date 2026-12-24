@@ -1,26 +1,26 @@
 class AgySwap < Formula
   desc "Switch Google Antigravity CLI and IDE accounts and monitor model quotas"
   homepage "https://agy-swap.aklkbqx.com"
-  version "3.2.0"
+  version "3.2.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/aklkbqx/agy-swap/releases/download/v3.2.0/agy-swap_v3.2.0_darwin_arm64"
-      sha256 "95b3eef7b237a4d243b412a32902ca2a670358d1868e8ede16cdb64b0085c08e"
+      url "https://github.com/aklkbqx/agy-swap/releases/download/v3.2.1/agy-swap_v3.2.1_darwin_arm64"
+      sha256 "9fd6ca5cf9fb03f04eb6b4ccfc71131c7b647ed0f6821eb1bc6844710847297a"
     else
-      url "https://github.com/aklkbqx/agy-swap/releases/download/v3.2.0/agy-swap_v3.2.0_darwin_amd64"
-      sha256 "ae8074942e1a8700dcfca6fe075644939122118118ca6dfba8dde56504b70b3f"
+      url "https://github.com/aklkbqx/agy-swap/releases/download/v3.2.1/agy-swap_v3.2.1_darwin_amd64"
+      sha256 "f754953161d75ded048cbbcaa27dd3183169ca92a66f9bbbf95d01e93c8ff9f6"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/aklkbqx/agy-swap/releases/download/v3.2.0/agy-swap_v3.2.0_linux_arm64"
-      sha256 "e6f7f0588b072c5c33154663cceaa7b8f41186d2b56648e5f7b2c0dc315996c5"
+      url "https://github.com/aklkbqx/agy-swap/releases/download/v3.2.1/agy-swap_v3.2.1_linux_arm64"
+      sha256 "fced96f914602b08c165ea0ebd12a69a58ed1cf92435e68217c771e4910cac74"
     else
-      url "https://github.com/aklkbqx/agy-swap/releases/download/v3.2.0/agy-swap_v3.2.0_linux_amd64"
-      sha256 "680750ec4c487b6f62aab4c3c8665482ad11eef501f19614fde1d7b9176084cb"
+      url "https://github.com/aklkbqx/agy-swap/releases/download/v3.2.1/agy-swap_v3.2.1_linux_amd64"
+      sha256 "a915b2f6b79f9257b291f59b1b6474d86b3683118ccff5b03fce2f0d275b5bbe"
     end
   end
 
